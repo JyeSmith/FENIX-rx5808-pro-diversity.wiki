@@ -1,3 +1,5 @@
+[How to Install](https://github.com/JyeSmith/FENIX-rx5808-pro-diversity/wiki/Installing)
+
 [How to Contribute](https://github.com/JyeSmith/FENIX-rx5808-pro-diversity/wiki/Contributing) - Setting up the IDE, stm32duino and libraries.
 
-[How to Install](https://github.com/JyeSmith/FENIX-rx5808-pro-diversity/wiki/Installing)
+[Voltage Calibration](https://github.com/JyeSmith/FENIX-rx5808-pro-diversity/wiki/Voltage-Calibration) - How to calibrate the voltage scale.  This does require use of a multimeter or some other device that can measure the voltage e.g. a battery charger.
